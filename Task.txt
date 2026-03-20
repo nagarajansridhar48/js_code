@@ -1,0 +1,344 @@
+Task 1 : Swap Two Variables
+
+  -> Store two numbers in variables.
+  -> Swap their values without using a third variable.
+
+Task 2 : Even or Odd
+
+  -> Take a number and check whether it is even or odd.
+
+Task 3 : Grade Calculator
+
+  -> Input marks (0–100).
+
+	Print grade:
+	  -> A (90–100)
+	  -> B (70–89)
+	  -> C (50–69)
+	  -> D (35–49)
+	  -> Fail (<35)
+
+Task 4 : Largest of Three Numbers
+
+  -> Take some numbers.
+  -> Find and print the largest.
+
+Task 5 : Multiplication Table
+
+  -> Take a number.
+  -> Print its multiplication table (1 to 10).
+
+Task 6 : Pattern Printing
+
+  -> Print this pattern using loops:
+  -> Examples...
+	*
+	**
+	***
+	****
+	*****
+
+Task 7 : Factorial Function
+
+  -> Create a function to calculate factorial of a number.
+
+Task 8 : Prime Number Check
+
+  -> Create a function that checks whether a number is prime.
+
+Task 9 : Arrow Function Practice
+
+  -> Convert a normal function into an arrow function.
+
+Task 10 : Global vs Local Scope
+
+  -> Declare a global variable.
+  -> Declare a local variable inside a function.
+  -> Print both and observe scope behavior.
+
+Task 11 : Sum of Digits
+
+  -> Take a number (e.g., 123).
+  -> Find and print the **sum of its digits.
+        Example: `123 → 1 + 2 + 3 = 6`
+
+Task 12 : Reverse a Number
+
+  -> Take a number.
+  -> Reverse it using loops.
+        Example: `456 → 654`
+
+Task 13 : Palindrome Check (Number)
+
+  -> Take a number.
+  -> Check whether it is a palindrome.
+        Example:
+		`121 → Palindrome`
+		`123 → Not Palindrome`
+
+Task 14 : Fibonacci Series
+
+  -> Take a number `n`.
+  -> Print the first `n` Fibonacci numbers.
+	Example: `n = 5 → 0 1 1 2 3`
+
+Task 15 : Count Vowels in a String
+
+  -> Take a string.
+  -> Count how many vowels (a, e, i, o, u) it contains.
+
+Task 16 : Reverse a String
+
+  -> Take a string.
+  -> Reverse it without using built-in reverse().
+
+Task 17 : Find Duplicate Elements in an Array
+
+  -> Take an array of numbers.
+  -> Find and print duplicate values.
+	Example: `[1,2,3,2,4,1] → 1, 2`
+
+Task 18 : Sum of Array Elements
+
+  -> Take an array.
+  -> Calculate and print the **sum of all elements.
+
+Task 19 : Find Maximum and Minimum in an Array
+
+  -> Take an array of numbers.
+  -> Find:
+	Maximum value
+	Minimum value
+	Print both.
+
+Task 20 : Simple Calculator Using Functions
+
+  -> Create functions for:
+	Addition
+	Subtraction
+	Multiplication
+	Division
+	-> Call the functions based on user input.
+
+Task 21 : create a products in array.
+
+  -> Like this "products = ["Shirt","Shoes","Watch","Bag","Cap","Belt","Jacket"]"
+  Calculate Total Pages
+  Show only 3 products per page
+  Calculate total number of pages using length
+
+Task 22 : Queue Management System (shift + push)
+
+  -> Simulate a ticket counter queue. Like this "queue = ["User1","User2","User3","User4"]"
+  Process:
+      Assign a button
+      When i click the button 
+        -> Serve first user
+        -> Move them to "served" list
+        -> Remaining queue updates properly
+  Output:
+    Remaining Queue: ["User2","User3","User4"]
+    Served Users: ["User1"]
+
+Task 23 : Custom Breadcrumb Builder
+
+  -> Given URL segments:
+      route = ["Electronics","Home","Mobiles","Products"];
+      Create breadcrumb like: (Output)
+      Home > Products > Electronics > Mobiles
+
+Task 24 : Cart Item Replacement (splice)
+      
+   -> cart = ["Shirt","Shoes","Watch","Cap"];
+
+  Replace "Watch" with "Bag"
+  Do not disturb other items
+  Print updated cart
+
+Task 25 : Rotate Left to Right
+  -> numbers = [10,20,30,40,57]
+  Output :-
+    [01,02,03,04,75]
+
+Task 26 : Remove Multiple Items
+
+  -> logs = ["Login","AddToCart","Payment","Logout","Login","Logout"];
+      Remove the 2nd and 3rd items in one operation
+      Print final logs
+
+Task 27 : Build Simple Notification System
+
+  -> notifications = [];
+      Assign Input box and Button elements.
+      Add 3 notifications in the array.
+      Remove oldest notification form the array.
+      Print remaining notifications.
+      print total array count.
+
+Task 28 : Implement Manual Pop Logic
+  
+  -> Without using pop():
+      Remove the value "4", arr = [1,2,3,4];
+
+Task 29 : Recent Search History System
+
+  -> Assign Input box and Button elements.
+  -> Add new search "Shoes" at array beginning.
+  -> Keep only latest 3 searches (remove last item if needed)
+  -> Print final searches using join(", ")
+      searches = ["Mobile","Laptop","Watch"];
+
+Task 30 : A real button-based FIFO Chat Queue system
+
+  -> messages = ["Hi","How are you?","Send file","Thanks"]
+  -> processedMessages = []
+
+      When user click the Send Button:
+        -> Print first message
+        -> Move it to processedMessagess
+        -> Show remaining messages
+        -> On next click → print next message.
+
+Task 31 : Create Recent Login Tracker
+
+  -> logins = ["User1","User2","User3"];
+
+    Add new login at beginning.
+    Keep maximum 4 recent logins.
+    Remove extra logins.
+    Using input box and submit button.
+
+Task 32 : Build Limited Size Cart
+
+  -> cart = [];
+      Maximum 5 items allowed
+      If user adds 6th item → remove first item automatically      
+
+
+
+Task 1 :-
+
+  console.log("1");
+
+  Promise.resolve().then(() => {
+  console.log("2");
+  });
+
+  console.log("3");
+
+
+Task 2 :-
+
+  console.log("1");
+
+  Promise.resolve().then(() => {
+  console.log("2");
+
+  Promise.resolve().then(() => {
+    console.log("3");
+  });
+
+  });
+
+  console.log("4");
+
+
+Task 3 :-
+
+  console.log("Start");
+
+  setTimeout(() => {
+  console.log("Timeout");
+  }, 0);
+
+  Promise.resolve().then(() => {
+  console.log("Promise");
+  });
+
+  console.log("End");
+
+
+Task 1 :-
+ Create a registration form with:
+    
+    -> Name
+    -> Email
+    -> Age
+  Requirements:
+
+    -> Remove extra spaces from name.
+    -> Email must include @ and .
+    -> Age must be a number and ≥ 18.
+    -> Show error message in DOM.
+    -> If valid → show "Registration Successful".
+
+Task 2 :-
+
+ const cart = [
+  { name: "Shirt", price: 500, qty: 2 },
+  { name: "Shoes", price: 1500, qty: 1 },
+  { name: "Cap", price: 300, qty: 3 }
+  ];
+  Requirements:
+
+    -> Calculate total price.
+    -> Add 18% GST.
+    -> Remove items where qty = 0.
+    -> Print final bill :
+
+{
+  name:Shirt =  qty : 2
+  name:Shoes =  qty : 1
+  name:Cap =  qty : 3
+            subtotal : 0000
+            gst   : 0000
+            -----------------
+            total : 0000
+}
+
+
+Task 3 :-
+
+ const students = [  
+  { name: "Arun", marks: [80, 75, 90] },
+  { name: "Vijay", marks: [60, 70, 65] },
+  { name: "Suriya", marks: [95, 92, 88] }
+  ];
+
+  Requirements:
+
+    -> Calculate average for each student.
+    -> Add grade:
+    90+ → A
+    75+ → B
+    60+ → C
+    -> Else → Fail
+    -> Return topper.
+    -> Convert name to uppercase.
+
+Task 4 :-
+
+ function fetchData() {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(["Product 1", "Product 2", "Product 3"]);
+    }, 2000);
+  });
+  }
+
+  Requirements:
+
+    -> Show "Loading..." in DOM.
+    -> After 2 seconds display product list.
+    -> Use async/await.
+    -> Handle errors using try/catch.
+
+Task 5 : 
+
+  const products = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+  Requirements:
+    
+    -> Add input box.
+    -> When user types → filter products.
+    -> Search should be case-insensitive.
+    -> Display filtered result in DOM.
